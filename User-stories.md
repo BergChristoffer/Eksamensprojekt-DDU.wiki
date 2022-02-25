@@ -2,7 +2,7 @@
 Spilleren kan vælge mellem at spille "singleplayer" eller "multiplayer" og oprette et navn til at spille med.
 
 ## User story 2
-Spilleren skal kunne bevæge sig rundt på en bane, hvor der strukturer.
+Spilleren skal kunne bevæge sig rundt på en bane, hvor der er strukturer.
 
 ## User story 3
 Spilleren skal kunne afyre sit våben mod fjender
