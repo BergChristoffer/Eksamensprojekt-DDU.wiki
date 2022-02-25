@@ -1,7 +1,10 @@
 # Skitser login
 ## Skitse 1
+[[https://github.com/BergChristoffer/Eksamensprojekt-DDU/blob/main/Billeder/Skitser.png]]
 ## Skitse 2
+[[https://github.com/BergChristoffer/Eksamensprojekt-DDU/blob/main/Billeder/Skitser2.png]]
 ## Skitse 3
+[[https://github.com/BergChristoffer/Eksamensprojekt-DDU/blob/main/Billeder/Skitser3.png]]
 
 # Skitser spil
 ## Skitse 4
